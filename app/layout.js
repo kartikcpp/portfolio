@@ -1,4 +1,5 @@
 import { Libre_Baskerville, Courier_Prime } from "next/font/google";
+import Nav from "./components/Nav";
 import "./globals.css";
 
 const serifFont = Libre_Baskerville({
@@ -23,6 +24,7 @@ export default function RootLayout({ children }) {
     <html lang="en">
       <body className={`${serifFont.variable} ${monoFont.variable}`}>
         <div className="film-grain" />
+        <Nav />
         {children}
       </body>
     </html>
