@@ -1,0 +1,28 @@
+.section {
+    padding: 4rem 0;
+    color: #fff;
+}
+
+.heading {
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+    color: var(--stranger-red);
+    text-transform: uppercase;
+    border-bottom: 2px solid var(--stranger-red);
+    display: inline-block;
+}
+
+.content {
+    font-size: 1.2rem;
+    line-height: 1.8;
+    max-width: 800px;
+    background: rgba(20, 20, 20, 0.8);
+    padding: 2rem;
+    border: 1px solid #333;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+}
+
+.highlight {
+    color: var(--stranger-red);
+    font-weight: bold;
+}
