@@ -8,6 +8,11 @@
     z-index: 10;
 }
 
+.hero.compact {
+    height: auto;
+    padding: 1rem 0;
+}
+
 .titleWrapper {
     margin-bottom: 2rem;
     text-align: center;
