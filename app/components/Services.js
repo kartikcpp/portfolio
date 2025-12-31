@@ -3,39 +3,39 @@ import { Brain, Eye, Sparkles, Server } from 'lucide-react';
 
 const services = [
     {
-        title: "Deep Learning & AI",
+        title: "Deep Learning Foundations",
         icon: Brain,
         items: [
-            "Custom PyTorch models",
-            "Research-oriented implementations",
-            "Model optimization & experimentation"
+            "Optimization (SGD, AdamW) & Loss Landscape",
+            "Backpropagation & Neural Network Dynamics",
+            "Regularization & Batch/Layer Normalization"
         ]
     },
     {
-        title: "Computer Vision",
+        title: "Advanced Vision Architectures",
         icon: Eye,
         items: [
-            "Image & video processing pipelines",
-            "Face swapping & generative vision",
-            "Detection, segmentation, representation learning"
+            "CNNs (ResNet, EfficientNet) & Vision Transformers (ViT)",
+            "Object Detection (YOLO, Faster R-CNN, DETR)",
+            "Semantic & Instance Segmentation"
         ]
     },
     {
-        title: "Generative AI",
+        title: "Generative & Self-Supervised",
         icon: Sparkles,
         items: [
-            "Diffusion models (DDPM, DDIM)",
-            "Image generation & fine-tuning",
-            "Dataset preparation & evaluation"
+            "Generative Models (VAEs, GANs, Diffusion)",
+            "Self-Supervised Learning (DINO, MAE, SimCLR)",
+            "Variational Inference (ELBO) & Latent Dynamics"
         ]
     },
     {
-        title: "End-to-End ML Systems",
+        title: "Production ML Systems",
         icon: Server,
         items: [
-            "Data → Training → Deployment",
-            "Reproducible, clean ML pipelines",
-            "Scalable architecture"
+            "Model Scaling, Pruning & Distillation",
+            "Efficient Training Pipelines (PyTorch Lightning)",
+            "Deployment (ONNX, TensorRT, Docker)"
         ]
     }
 ];
